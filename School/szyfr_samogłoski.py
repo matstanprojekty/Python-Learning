@@ -21,8 +21,7 @@ def cipher(word, shift):
     for i in word:
         if i not in vowels:
             new_value = ord(i) + shift
-            final_value = chr(new_value)
-            ciphered_word += final_value
+            ciphered_word += chr(new_value)
         else:
             ciphered_word += i
     return ciphered_word
