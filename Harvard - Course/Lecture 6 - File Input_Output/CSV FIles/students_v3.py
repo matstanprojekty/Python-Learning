@@ -1,0 +1,13 @@
+import csv
+
+students = []
+
+with open("students_v2.csv") as file:
+    reader = csv.reader(file)
+    for name, home in reader:
+        students.append({"name": name, "home": home})
+
+for student in sorted(students, key=lambda student: student["name"]):
+    # it means that here comes a function but it doesn't have a name, it's anonymous
+    print(f"{student['name']} is in {student['home']}")
+
