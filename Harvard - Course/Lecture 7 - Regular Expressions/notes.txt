@@ -1,0 +1,16 @@
+* \d decimal digit
+* \D not a decimal digit
+* \s whitespace characters
+* \S not a whitespace character
+* \w word character - as well as numbers and the underscore [a-zA-Z0-9_]
+* ""\W not a word character
+* [""] ^ - start
+* Shift+Tab$ - ending
+* if we put a backslash \ in fron of special symbols in regex they lose their powers - for * instance \. (looking literally for a dot) \\ (looking literally for a backslash)
+* A|B - either A or B
+* (...) - a group
+* (?: ...) - non-capturing version - Adding ?: right after the opening parenthesis turns * off the second behavior. It still groups the pattern together, but discards the saved * memory.
+* 
+* re.IGNORECASE / re.I - "python" matches "python", "Python", "PYTHON", and "pYtHoN"
+* re.MULTILINE / re.M - ^ and $ match the start and end of every individual line (right * after and right before \n)
+* re.DOTALL / re.S - matches everything, including newlines (\n), letting patterns span across multiple line
